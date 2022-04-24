@@ -1,1 +1,4 @@
-This sidebar is not informative yet, but it aspires to get there one day.
+[GIS Resources](https://github.com/integratecology/Lab-Resources/wiki/GIS-Resources)
+
+International Student Resources
+
