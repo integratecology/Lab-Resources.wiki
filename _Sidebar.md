@@ -1,1 +1,1 @@
-This is an informative sidebar.
+This sidebar is not informative yet, but it aspires to be informative eventually.
