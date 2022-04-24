@@ -2,6 +2,6 @@
 
 [**International Student Resources**](https://github.com/integratecology/Lab-Resources/wiki/International-Student-Resources)
 
-[**Research Tools**]
+[**Research Tools**](https://github.com/integratecology/Lab-Resources/wiki/Research-Tools)
 
 [**University Resources**]
