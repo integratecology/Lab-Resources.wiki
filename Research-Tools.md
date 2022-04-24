@@ -1,4 +1,4 @@
-### Everyone in the lab is expected to use a few common tools so we can help each other conduct research efficiently. It would be useful to bookmark these websites (as well as the lab wiki):
+**Everyone in the lab is expected to use a few common tools so we can help each other conduct research efficiently. It would be useful to bookmark these websites (as well as the lab wiki):**
 
 [GitHub](https://github.com/)
 
@@ -6,7 +6,7 @@
 
 [Slack](https://alstonlab.slack.com)
 
-### Here are also some tutorials for tools you may use:
+**Here are also some tutorials for tools you may use:**
 
 [Linux Command Tutorial](https://linuxcommand.org/lc3_learning_the_shell.php)
 
