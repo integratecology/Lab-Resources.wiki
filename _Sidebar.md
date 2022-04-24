@@ -4,4 +4,4 @@
 
 [**Research Tools**](https://github.com/integratecology/Lab-Resources/wiki/Research-Tools)
 
-[**University Resources**]
+[**University Resources**](https://github.com/integratecology/Lab-Resources/wiki/University-Resources)
