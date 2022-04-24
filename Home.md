@@ -1,6 +1,4 @@
-This is the wiki for our research group
-
-In this wiki, you will find links to various resources we use to conduct research. These include:
+This is the wiki for our research group. In this wiki, you will find links to various resources we use to conduct research (see the "Pages" box on the right). These include:
 
 
 GIS Resources: A list of data sources that are useful for our research.
