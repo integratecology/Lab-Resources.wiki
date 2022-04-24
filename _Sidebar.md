@@ -1,4 +1,7 @@
-[GIS Resources](https://github.com/integratecology/Lab-Resources/wiki/GIS-Resources)
+[**GIS Resources**](https://github.com/integratecology/Lab-Resources/wiki/GIS-Resources)
 
-International Student Resources
+[**International Student Resources**](https://github.com/integratecology/Lab-Resources/wiki/International-Student-Resources)
 
+[**Research Tools**]
+
+[**University Resources**]
