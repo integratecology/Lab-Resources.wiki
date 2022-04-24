@@ -1,1 +1,1 @@
-This sidebar is not informative yet, but it aspires to be informative eventually.
+This sidebar is not informative yet, but it aspires to get there one day.
