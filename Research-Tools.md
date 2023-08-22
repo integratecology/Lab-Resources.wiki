@@ -6,8 +6,6 @@
 
 [Overleaf](https://www.overleaf.com)
 
-[Slack](https://alstonlab.slack.com)
-
 [MoveBank](https://www.movebank.org/)
 
 **Here are also some tutorials for tools you may use:**
