@@ -1,6 +1,6 @@
 **Everyone in the lab is expected to use a few common tools so we can help each other conduct research efficiently. It would be useful to bookmark these websites (as well as the lab wiki):**
 
-[UA HPC](https://portal.hpc.arizona.edu/portal/)
+[UA HPC](https://portal.hpc.arizona.edu/portal/) [Tutorial](https://github.com/integratecology/Lab-Resources/wiki/Getting-started-with-the-UA-HPC)
 
 [GitHub](https://github.com/)
 
