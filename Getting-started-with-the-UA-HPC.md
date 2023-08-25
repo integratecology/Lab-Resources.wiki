@@ -1,5 +1,10 @@
 Tutorial video: https://www.youtube.com/watch?v=xlgL6u1jkVI
 
+Registering for an HPC account:
+- go to the UA HPC portal at https://portal.hpc.arizona.edu/portal/ (this will automatically register you)
+- then go to https://portal.hpc.arizona.edu/portal/sendlink.php and enter jmalston@arizona.edu in the email address bar
+- JMA will then sponsor your request
+
 Adding users or XDISK storage (for PIs):
 - go to the UA HPC portal at https://portal.hpc.arizona.edu/portal/
 - click on “Manage Groups”, “Add New Group”, and then you can name the group and add members to the group (i.e., add grad students) —> you can also do this if you want to add a group for a class to be able to access the HPC
