@@ -1,9 +1,9 @@
 Here are some GIS resources:
 
-Arizona
+**Arizona**
 
 
-USA
+**USA**  
 [Microsoft Building Footprints](https://github.com/Microsoft/USBuildingFootprints)  
 [NLCD Land Cover](https://www.mrlc.gov/)  
 [TIGER Roads](https://www.census.gov/cgi-bin/geo/shapefiles/index.php)  
@@ -11,6 +11,6 @@ USA
 [USFWS National Wetlands Inventory](https://www.fws.gov/program/national-wetlands-inventory/wetlands-mapper)  
 [USGS Earth Explorer](https://earthexplorer.usgs.gov/)  
 
-North America
+**North America**
 
-Global
+**Global**
