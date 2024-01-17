@@ -10,6 +10,7 @@ Here are some GIS resources:
 [USGS Waterways](https://www.usgs.gov/national-hydrography/access-national-hydrography-products)
 [USFWS National Wetlands Inventory](https://www.fws.gov/program/national-wetlands-inventory/wetlands-mapper)  
 [USGS Earth Explorer](https://earthexplorer.usgs.gov/)  
+[MTBS Fire Data](https://www.mtbs.gov/direct-download)  
 
 **North America**
 
