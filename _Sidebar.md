@@ -1,3 +1,5 @@
+## [General Advice](https://github.com/integratecology/Lab-Resources/wiki/General-Advice/)
+
 ## [GIS Resources](https://github.com/integratecology/Lab-Resources/wiki/GIS-Resources)
 
 ## [International Student Resources](https://github.com/integratecology/Lab-Resources/wiki/International-Student-Resources)
